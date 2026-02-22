@@ -1,6 +1,6 @@
 import { GoogleGenAI } from "@google/genai";
 
-const genAI = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY || "AIzaSyCnCucVz-ENbOcSJDhhvj_hQ_G0r7lxl64" });
+const genAI = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY ||  ""});
 
 export const model = genAI.models.generateContent.bind(genAI.models);
 
